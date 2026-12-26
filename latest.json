@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "build": 518138,
-  "url": "https://github.com/usmankdesign/macisland-releases/releases/download/v1.0.0/MacIsland-1.0.0.zip",
-  "sha256": "72de05871324f0e751b6b4f5e5b7d5539ea528cfd62d219faf350f000b174e8a",
+  "build": 518156,
+  "url": "https://raw.githubusercontent.com/usmankdesign/macisland-releases/main/downloads/MacIsland-1.0.0.zip",
+  "sha256": "c69bfbb80ba439bd3c02b2bd1235f00ae99e816553992c053eaefe2a4d9f603f",
   "minimumSystemVersion": "14.0",
   "published": "2026-12-27",
   "notes": "The first release: the notch as a Dynamic Island, with the AI Assistant, Live Activities, Shelf, Mirror, media, calendar and more.",

@@ -19,7 +19,7 @@ Apple Intelligence (macOS 26 or later), or with your own Anthropic key.
 <details>
 <summary>Installing by hand instead</summary>
 
-1. Download `MacIsland-x.y.z.zip` from [Releases](https://github.com/usmankdesign/macisland-releases/releases/latest) and open it.
+1. Download the newest `MacIsland-x.y.z.zip` from the [downloads folder](downloads) and open it.
 2. Drag **MacIsland** into **Applications** and open it.
 3. macOS will say it can't check the app. Open **System Settings › Privacy & Security**, scroll down
    and click **Open Anyway** next to MacIsland. You only do this once.
@@ -35,6 +35,12 @@ Keys are checked on your Mac; nothing about you is sent anywhere.
 ## Get a license
 
 Contact Usman Qureshi to buy a license key.
+
+## Versions
+
+| Version | Date | What's new |
+|---|---|---|
+| 1.0.0 | 27 Dec 2026 | The first release: the notch as a Dynamic Island, with the AI Assistant, Live Activities, Shelf, Mirror, media, calendar and more. |
 
 ## Updates
 
