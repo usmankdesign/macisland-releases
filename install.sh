@@ -19,7 +19,7 @@ field() { printf %s "$JSON" | /usr/bin/python3 -c "import json,sys; print(json.l
 VERSION=$(field version); URL=$(field url); SHA=$(field sha256)
 [ -n "$VERSION" ] && [ -n "$URL" ] && [ -n "$SHA" ] || die "The release feed is incomplete."
 
-say "Downloading MacIsland $VERSION…"
+say "Downloading MacIsland ${VERSION}…"
 WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT
 curl -fL --progress-bar -o "$WORK/MacIsland.zip" "$URL" || die "Download failed."
@@ -35,5 +35,5 @@ ditto "$WORK/app/MacIsland.app" /Applications/MacIsland.app
 xattr -dr com.apple.quarantine /Applications/MacIsland.app 2>/dev/null || true
 open /Applications/MacIsland.app
 
-say "MacIsland $VERSION is installed. Move the pointer to the notch to start."
+say "MacIsland ${VERSION} is installed. Move the pointer to the notch to start."
 echo "Your free trial lasts 3 days. Add a license key any time in MacIsland Settings › License."
